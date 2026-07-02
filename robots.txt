@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dataanalyticslabarg-png.github.io/Website_Eli/sitemap.xml
+Sitemap: https://dataanalyticslabarg-png.github.io/psicologa-eliana-gomez/sitemap.xml
